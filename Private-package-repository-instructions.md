@@ -3,7 +3,7 @@ Virtualenv is required, otherwise it will think that it should try to serve all 
 1. Install virtualenv
 
 ```
-    pip3 install virtualenv
+pip3 install virtualenv
 ```
 
 2. Make a package directory, virtual environment and install pypiserver. We will need this directory alot.
