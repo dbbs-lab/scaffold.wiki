@@ -30,7 +30,7 @@ import scaffold
 import numpy as np
 
 # Create a scaffold with x, z size = 150 x 150 micrometers
-config = JSONConfig(file='mouse_cerebellum.json')
+config = JSONConfig(file='my_config.json')
 config.verbosity = 3
 config.resize(X=150, Z=150)
 scaffold = Scaffold(config)
